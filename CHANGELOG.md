@@ -11,8 +11,8 @@ No code changes after App version 15. Model v10 was added to the field
 unit and is the model reported in the manuscript
 (precision 0.846, recall 0.672, mAP@0.5 0.744 on the frozen test set). The
 field unit's internet now comes from a USB Wi-Fi adapter in place of the
-Wi-Fi repeater and USB-to-Ethernet adapter. The README files were updated to
-match the final manuscript, v87.
+Wi-Fi repeater and USB-to-Ethernet adapter. The README files match the final
+manuscript, v100 (December 2026), which replaced v87 and the versions after it.
 
 ## App version 15: upload a new model (2026-11-05)
 

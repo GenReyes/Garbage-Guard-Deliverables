@@ -6,9 +6,9 @@ sources are listed in the manuscript's References section.
 
 ## The manuscript
 
-The manuscript is kept as numbered Word files with a PDF beside each,
-`Garbage-Guard v<n>.docx` and `.pdf`. The highest number is the final
-version, **v87**. Earlier versions stay in the repository's history.
+The final manuscript is **v100**, a Word file with a PDF beside it
+(217 pages, signed approval sheet on page ii). Earlier numbered versions were
+removed from this folder and stay in the repository's history.
 
 After opening the .docx, right-click the table of contents and the lists of
 figures and tables and choose **Update Field**.
@@ -17,13 +17,14 @@ figures and tables and choose **Update Field**.
 
 | Item | What it is |
 |---|---|
-| `Garbage-Guard v87.docx`, `Garbage-Guard v87.pdf` | The final manuscript, Chapters I to V with Appendices A to J |
+| `Garbage-Guard v100.docx`, `Garbage-Guard v100.pdf` | The final manuscript, Chapters I to V with Appendices A to M and the students' bionote |
+| `Garbage-Guard Approval Sheet (final signed).pdf` | Scan of the signed approval sheet used on page ii |
+| `Garbage-Guard Hardbound FORMAT v2.pdf` | Binding instructions for the bookbinder: green case binding, gold lettering, cover and spine text |
 | `Garbage-Guard Final Defense v6.html`, `.pdf` | The final defense slide deck |
 | `Garbage-Guard Patent Draft v4.pdf` | The patent draft |
 | [`Figures/`](Figures/) | The diagrams in the manuscript, each as an HTML source and a PNG, plus the folders below |
 | [`Figures/Components/`](Figures/Components/) | Photos of the finished prototype |
 | [`Figures/Screenshots/`](Figures/Screenshots/) | Dashboard, app and deployment images taken from the manuscript for the home README |
-| `THESIS FILES.url` | Shortcut to the group's shared Drive folder |
 
 Each image folder describes its images in `sources.txt`.
 
@@ -32,6 +33,7 @@ Each image folder describes its images in `sources.txt`.
 | Diagram | File |
 |---|---|
 | Conceptual framework | `GarbageGuard_Conceptual_Framework` |
+| Fishbone diagram of the related literature | `GarbageGuard_Fishbone` |
 | Block diagram | `GarbageGuard_Block_Diagram` |
 | System architecture | `GarbageGuard_System_Architecture` |
 | System flowchart | `GarbageGuard_System_Flowchart` |

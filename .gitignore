@@ -38,3 +38,6 @@ gg_firebase.json
 gg_firebase.good.json
 gg_usage.json
 *.tmp
+
+# Personal print copy kept on this PC only
+Documents/Personal Copy/

@@ -93,14 +93,14 @@ site. Plastic bags at the creek are the weakest class.
 |---|---|
 | [`Raspberry Pi 5/`](Raspberry%20Pi%205/) | The system: detection engine, counter, web server and dashboard, Firebase sync, buzzer, UPS readout, power and screen handling, and their unit tests. Start with its [README](Raspberry%20Pi%205/README.md). |
 | [`Mobile App/`](Mobile%20App/) | The Android Studio project, the installable APK, a mock server with the same API as the Pi, the API reference and the Firebase guide. Start with its [README](Mobile%20App/README.md). |
-| [`Documents/`](Documents/) | The manuscript, the final defense deck, the patent draft, and the team's figures. See its [README](Documents/README.md). |
+| [`Documents/`](Documents/) | The final manuscript, the signed approval sheet, the bookbinder's guide, the final defense deck, the patent draft, and the team's figures. See its [README](Documents/README.md). |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed in each version of the Pi software and the app. |
 
 ## Quick links
 
 | I want to... | Go to |
 |---|---|
-| Read the thesis | [`Documents/Garbage-Guard v87.pdf`](Documents/Garbage-Guard%20v87.pdf) |
+| Read the thesis | [`Documents/Garbage-Guard v100.pdf`](Documents/Garbage-Guard%20v100.pdf) |
 | Run the system on the Pi | [`Raspberry Pi 5/README.md`](Raspberry%20Pi%205/README.md), "Running it" |
 | Set up and calibrate at the creek | [`Raspberry Pi 5/GarbageGuard_Field_Reference.md`](Raspberry%20Pi%205/GarbageGuard_Field_Reference.md) |
 | Install the app on a phone | [`Mobile App/Garbage-Guard v15.apk`](Mobile%20App/Garbage-Guard%20v15.apk) |
